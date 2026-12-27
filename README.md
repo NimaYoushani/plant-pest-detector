@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,55:15803D,100:A3E635&height=180&section=header&text=Citrus%20Pest%20Detector&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Offline%20Image-Based%20Pest%20Recognition&descAlignY=60&descSize=15" alt="Citrus Pest Detector banner" width="100%" />
+  <img src="assets/banner.svg" alt="Citrus Pest Detector banner" width="100%" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Application-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
